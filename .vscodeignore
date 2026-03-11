@@ -1,0 +1,9 @@
+.vscode/**
+.vscode-test/**
+.github/**
+.gitignore
+.gitattributes
+node_modules/**
+vsc-extension-quickstart.md
+CHANGELOG.md
+pnpm-lock.yaml

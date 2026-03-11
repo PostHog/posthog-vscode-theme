@@ -1,0 +1,50 @@
+{
+  "name": "posthog-vscode-theme",
+  "displayName": "PostHog Theme",
+  "description": "The official PostHog color theme for VS Code. Warm neutrals, bold accents, and hedgehog-approved syntax highlighting.",
+  "version": "0.0.1",
+  "publisher": "PostHog",
+  "license": "MIT",
+  "icon": "resources/theme-logo.png",
+  "galleryBanner": {
+    "color": "#1E1F23",
+    "theme": "dark"
+  },
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "posthog",
+    "theme",
+    "dark",
+    "light",
+    "color-theme",
+    "analytics",
+    "developer"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PostHog/posthog-vscode-theme"
+  },
+  "bugs": {
+    "url": "https://github.com/PostHog/posthog-vscode-theme/issues"
+  },
+  "homepage": "https://github.com/PostHog/posthog-vscode-theme#readme",
+  "contributes": {
+    "themes": [
+      {
+        "label": "PostHog Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/PostHog Dark-color-theme.json"
+      },
+      {
+        "label": "PostHog Light",
+        "uiTheme": "vs",
+        "path": "./themes/PostHog Light-color-theme.json"
+      }
+    ]
+  }
+}
